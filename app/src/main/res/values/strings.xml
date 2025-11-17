@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lab 5</string>
+    <string name="enter_currency_code_e_g_usd">Enter currency code (e.g., USD)</string>
+    <string name="reload_rates">Reload rates</string>
+</resources>
